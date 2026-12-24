@@ -1,7 +1,6 @@
 class Memorai < Formula
   desc "Local memory for coding agents that you govern"
   homepage "https://github.com/StefVanG/memorAI"
-  version "0.2.0"
   license "AGPL-3.0-or-later"
 
   on_macos do
